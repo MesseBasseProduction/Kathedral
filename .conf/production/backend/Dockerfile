@@ -1,6 +1,8 @@
 # Creating multi-stage build for production
 FROM node:22-alpine as build
 
+ENV NODE_OPTIONS="--max-old-space-size=1536"
+
 ARG ARG_PORT
 ARG ARG_BACKEND_URL
 ENV BACKEND_PORT=$ARG_PORT

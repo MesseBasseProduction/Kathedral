@@ -4,13 +4,18 @@ services:
     restart: always
     build:
       context: .
-      dockerfile: .conf/production/backend/Dockerfile
+      dockerfile: .conf/development/backend/Dockerfile
       args:
         ARG_PORT: ${BACKEND_PORT}
         ARG_BACKEND_URL: ${BACKEND_URL}
     env_file: .env
     volumes:
-      - uploads:/opt/app/public
+      - ./backend/config:/opt/app/config
+      - ./backend/src:/opt/app/src
+      - ./backend/package.json:/opt/package.json
+      - ./backend/yarn.lock:/opt/yarn.lock
+      - ./backend/public/uploads:/opt/app/public/uploads
+      - .env:/opt/app/.env
     ports:
       - ${BACKEND_PORT}:${BACKEND_PORT}
     depends_on:
@@ -25,7 +30,7 @@ services:
       POSTGRES_DB: ${DATABASE_NAME}
       PGPORT: ${DATABASE_PORT}
     volumes:
-      - data:/var/lib/postgresql/data/ #using a volume
+      - ./backend/postgres/data:/var/lib/postgresql/data/
 volumes:
   data:
   uploads:
