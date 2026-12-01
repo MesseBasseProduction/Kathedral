@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_band_website_bw_members",
+  "info": {
+    "displayName": "BW-Member"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "picture": {
+      "type": "component",
+      "component": "band-website.bw-picture",
+      "repeatable": false
+    },
+    "bio": {
+      "type": "richtext"
+    },
+    "roles": {
+      "type": "component",
+      "component": "band-website.bw-member-role",
+      "repeatable": true,
+      "required": true
+    },
+    "range": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_band_website_bw_pictures",
+  "info": {
+    "displayName": "BW-Picture"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "credit": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

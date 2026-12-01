@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_band_website_bw_events",
+  "info": {
+    "displayName": "BW-Event"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "picture": {
+      "type": "component",
+      "component": "band-website.bw-picture",
+      "repeatable": false
+    },
+    "date": {
+      "type": "date",
+      "required": true
+    },
+    "place": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,71 @@
+{
+  "collectionName": "components_band_website_bw_releases",
+  "info": {
+    "displayName": "BW-Release"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "artist": {
+      "type": "string",
+      "required": true
+    },
+    "cover": {
+      "type": "component",
+      "component": "band-website.bw-picture",
+      "repeatable": false,
+      "required": true
+    },
+    "audio": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "files",
+        "audios"
+      ]
+    },
+    "date": {
+      "type": "date",
+      "required": true
+    },
+    "duration": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "labelUrl": {
+      "type": "string",
+      "required": true
+    },
+    "showOnMainPage": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "links": {
+      "type": "component",
+      "component": "band-website.bw-link",
+      "repeatable": true,
+      "required": false
+    },
+    "moreLinks": {
+      "type": "component",
+      "component": "band-website.bw-link",
+      "repeatable": true
+    },
+    "tracks": {
+      "type": "component",
+      "component": "band-website.bw-track",
+      "repeatable": true,
+      "required": true
+    }
+  },
+  "config": {}
+}

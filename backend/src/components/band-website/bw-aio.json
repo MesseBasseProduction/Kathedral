@@ -1,0 +1,60 @@
+{
+  "collectionName": "components_band_website_bw_aios",
+  "info": {
+    "displayName": "BW-AIO"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "bio": {
+      "type": "richtext",
+      "required": true
+    },
+    "picture": {
+      "type": "component",
+      "component": "band-website.bw-picture",
+      "repeatable": true,
+      "required": true
+    },
+    "members": {
+      "type": "component",
+      "component": "band-website.bw-member",
+      "repeatable": true
+    },
+    "pastMembers": {
+      "type": "component",
+      "component": "band-website.bw-member",
+      "repeatable": true
+    },
+    "events": {
+      "type": "component",
+      "component": "band-website.bw-event",
+      "repeatable": true
+    },
+    "releases": {
+      "type": "component",
+      "component": "band-website.bw-release",
+      "repeatable": true
+    },
+    "medias": {
+      "type": "component",
+      "component": "band-website.bw-media-frame",
+      "repeatable": true
+    },
+    "links": {
+      "type": "component",
+      "component": "band-website.bw-link",
+      "repeatable": true
+    },
+    "styles": {
+      "type": "component",
+      "component": "band-website.bw-style",
+      "repeatable": false,
+      "required": true
+    }
+  },
+  "config": {}
+}

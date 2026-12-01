@@ -1,0 +1,62 @@
+{
+  "collectionName": "components_band_website_bw_media_frames",
+  "info": {
+    "displayName": "BW-Media"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "iframe",
+        "image"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "iframe"
+          ]
+        }
+      },
+      "required": true
+    },
+    "link": {
+      "type": "string",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "iframe"
+          ]
+        }
+      },
+      "required": true
+    },
+    "image": {
+      "type": "component",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "image"
+          ]
+        }
+      },
+      "component": "band-website.bw-picture",
+      "repeatable": false,
+      "required": true
+    }
+  },
+  "config": {}
+}

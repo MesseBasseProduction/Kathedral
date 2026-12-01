@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_band_website_bw_styles",
+  "info": {
+    "displayName": "BW-Style"
+  },
+  "options": {},
+  "attributes": {
+    "mainColor": {
+      "type": "string",
+      "required": true
+    },
+    "gradientStart": {
+      "type": "string",
+      "required": true
+    },
+    "gradientEnd": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

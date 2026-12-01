@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_band_website_bw_tracks",
+  "info": {
+    "displayName": "BW-Track"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "duration": {
+      "type": "string",
+      "required": true
+    },
+    "composer": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

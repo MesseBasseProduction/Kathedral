@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_band_website_bw_links",
+  "info": {
+    "displayName": "BW-Link"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "amazon",
+        "apple",
+        "bandcamp",
+        "beatport",
+        "deezer",
+        "discogs",
+        "facebook",
+        "flickr",
+        "genius",
+        "github",
+        "instagram",
+        "juno",
+        "linkedin",
+        "mixcloud",
+        "musicbrainz",
+        "qobuz",
+        "reverbnation",
+        "sevendigital",
+        "soundcloud",
+        "spotify",
+        "tidal",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

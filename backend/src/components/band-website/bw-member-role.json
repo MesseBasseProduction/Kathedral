@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_band_website_bw_member_roles",
+  "info": {
+    "displayName": "BW-MemberRole"
+  },
+  "options": {},
+  "attributes": {
+    "role": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "leadvocals",
+        "backvocals",
+        "guitar",
+        "saxophone",
+        "trumpet",
+        "trombone",
+        "keyboard",
+        "bass",
+        "doublebass",
+        "percussion",
+        "drums"
+      ]
+    }
+  },
+  "config": {}
+}
